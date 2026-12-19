@@ -793,9 +793,9 @@
       );
       // Parallax en la imagen interior
       var imgWrap = row.querySelector(".ps-img-wrap");
-      var img = row.querySelector(".ps-img");
-      if (imgWrap && img) {
-        gsap.fromTo(img,
+      var imgs = row.querySelectorAll(".ps-img");
+      if (imgWrap && imgs.length) {
+        gsap.fromTo(imgs,
           { y: "-8%" },
           {
             y: "8%", ease: "none",
@@ -804,6 +804,22 @@
               start: "top bottom",
               end: "bottom top",
               scrub: 1
+            }
+          }
+        );
+      }
+      // Crossfade: con el scroll, la 1ª foto da paso a la 2ª
+      var fadeImg = row.querySelector(".ps-img--live-2");
+      if (imgWrap && fadeImg) {
+        gsap.fromTo(fadeImg,
+          { opacity: 0 },
+          {
+            opacity: 1, ease: "none",
+            scrollTrigger: {
+              trigger: imgWrap,
+              start: "top 65%",
+              end: "bottom 35%",
+              scrub: 0.6
             }
           }
         );
