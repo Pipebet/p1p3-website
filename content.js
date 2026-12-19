@@ -42,7 +42,7 @@
         sessionlist: [
           { n: "001", title: "Overdrive", label: "P1P3", year: "2026", kind: "Session", desc: "Saturated drive, maximum gain — pushed past the limit", url: "https://soundcloud.com/pipe-778963801/overdrive" },
           { n: "002", title: "Beyond the Rhythm", label: "P1P3", year: "2026", kind: "Session", desc: "Melodic underground — no boundaries, pure flow", url: "https://soundcloud.com/pipe-778963801/beyond" },
-          { n: "003", title: "Mind Collapse",   label: "P1P3", year: "2026", kind: "Session", desc: "Full-throttle techno — built for the peak hour", url: "https://soundcloud.com/pipe-778963801/mindcollapse" },
+          { n: "003", title: "Other Dimension", label: "P1P3", year: "2026", kind: "Session", desc: "Full-throttle techno — built for the peak hour", url: "https://soundcloud.com/pipe-778963801/otherdimension" },
           { n: "004", title: "Groove Frecuency II", label: "P1P3", year: "2026", kind: "Session", desc: "Raw rhythm, hardened groove — dance floor pressure", url: "https://soundcloud.com/pipe-778963801/groovefrecuency2" },
           { n: "005", title: "Critical Hit", label: "P1P3", year: "2026", kind: "Session", desc: "Sharp hits, relentless pressure — straight for the jugular", url: "https://soundcloud.com/pipe-778963801/critical-hit" },
           { n: "006", title: "1 Night in Ibiza", label: "P1P3", year: "2026", kind: "Session", desc: "Sun-drenched melodics into peak-time island energy", url: "https://soundcloud.com/pipe-778963801/1nightinibiza" },
@@ -181,7 +181,7 @@
         sessionlist: [
           { n: "001", title: "Overdrive", label: "P1P3", year: "2026", kind: "Sesión", desc: "Drive saturado, ganancia al máximo — más allá del límite", url: "https://soundcloud.com/pipe-778963801/overdrive" },
           { n: "002", title: "Beyond the Rhythm", label: "P1P3", year: "2026", kind: "Sesión", desc: "Underground melódico — sin límites, flujo puro", url: "https://soundcloud.com/pipe-778963801/beyond" },
-          { n: "003", title: "Mind Collapse",   label: "P1P3", year: "2026", kind: "Sesión", desc: "Techno a fondo — construido para el momento cumbre", url: "https://soundcloud.com/pipe-778963801/mindcollapse" },
+          { n: "003", title: "Other Dimension", label: "P1P3", year: "2026", kind: "Sesión", desc: "Techno a fondo — construido para el momento cumbre", url: "https://soundcloud.com/pipe-778963801/otherdimension" },
           { n: "004", title: "Groove Frecuency II", label: "P1P3", year: "2026", kind: "Sesión", desc: "Ritmo crudo, groove endurecido — presión en la pista", url: "https://soundcloud.com/pipe-778963801/groovefrecuency2" },
           { n: "005", title: "Critical Hit", label: "P1P3", year: "2026", kind: "Sesión", desc: "Golpes certeros, presión constante — directo a la yugular", url: "https://soundcloud.com/pipe-778963801/critical-hit" },
           { n: "006", title: "1 Night in Ibiza", label: "P1P3", year: "2026", kind: "Sesión", desc: "Melodía bañada de sol hacia energía isleña de peak time", url: "https://soundcloud.com/pipe-778963801/1nightinibiza" },
