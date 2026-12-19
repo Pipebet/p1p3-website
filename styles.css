@@ -556,6 +556,7 @@ img { display: block; max-width: 100%; }
 .ps-row--left  .ps-img { object-position: center 20%; }
 .ps-row--right .ps-img { object-position: center 35%; }
 .ps-img--portrait { object-position: center 38%; transform: scale(0.97); transform-origin: center 38%; }
+.ps-row--right .ps-img--live { object-position: center 60%; }
 .ps-img-wrap:hover .ps-img { filter: contrast(1.1) saturate(1); }
 
 /* Overlay lateral que une imagen con texto */
