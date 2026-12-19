@@ -558,6 +558,7 @@ img { display: block; max-width: 100%; }
 .ps-img--portrait { object-position: center 38%; transform: scale(0.97); transform-origin: center 38%; }
 .ps-row--right .ps-img--live { object-position: center 60%; }
 .ps-row--right .ps-img--live-2 { object-position: center 42%; opacity: 0; }
+.ps-row--left .ps-img--world { object-position: center 65%; }
 .ps-img-wrap:hover .ps-img { filter: contrast(1.1) saturate(1); }
 
 /* Overlay lateral que une imagen con texto */
@@ -594,6 +595,8 @@ img { display: block; max-width: 100%; }
   letter-spacing: -0.025em;
   color: var(--ink);
 }
+.ps-title--long { font-size: clamp(30px, 3.4vw, 48px); line-height: 1; }
+@media (max-width: 700px) { .ps-title--long { font-size: clamp(34px, 10vw, 48px); } }
 .ps-desc {
   font-size: 11px;
   letter-spacing: 0.12em;
